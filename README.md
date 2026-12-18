@@ -1,3 +1,6 @@
+<img src="docs/walkthrough.gif" width="100%" alt="The app in use: Cairo's current conditions and forecast, the city picker with two Cairos, and the message shown when the connection drops" />
+
+*The app in use: Cairo's current conditions and forecast, the city picker when a name matches two places, and the message shown when the connection drops.*
 <h1 align="center">Weather App</h1>
 
 <p align="center"><em>A small Windows weather app: type a city, see the current conditions, the next 5 days, and the weather hour by hour.</em></p>
