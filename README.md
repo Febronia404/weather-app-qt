@@ -1,4 +1,4 @@
-<img src="docs/screens.gif" width="100%" alt="Real screens from the app: Alexandria's current conditions and forecast, the city picker with two Cairos, and the message shown when the connection drops" />
+<img src="docs/preview.gif" width="100%" alt="Real screens from the app: Alexandria's current conditions and forecast, the city picker with two Cairos, and the message shown when the connection drops" />
 
 *Real screens from the app: Alexandria's current conditions and forecast, the city picker when a name matches two places, and the message shown when the connection drops.*
 
