@@ -1,6 +1,7 @@
-<img src="docs/preview.gif" width="100%" alt="Real screens from the app: Alexandria's current conditions and forecast, the city picker with two Cairos, and the message shown when the connection drops" />
+<img src="docs/header.svg" width="100%" alt="A drifting cloud drops rain on a navy sky, the sun dims while it rains, and a temperature card flips from 21 to 18 degrees" />
 
-*Real screens from the app: Alexandria's current conditions and forecast, the city picker when a name matches two places, and the message shown when the connection drops.*
+*The cloud drifts, the rain falls, and the temperature card flips.*
+
 
 
 <h1 align="center">Weather App</h1>
