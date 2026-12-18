@@ -1,8 +1,6 @@
-<img src="docs/header.svg" width="100%" alt="A drifting cloud drops rain on a navy sky, the sun dims while it rains, and a temperature card flips from 21 to 18 degrees" />
+<img src="docs/header-girl.svg" width="100%" alt="A drifting cloud drops rain on a navy sky while a girl in a blue hoodie opens a small umbrella, the sun dims, and a temperature card flips from 21 to 18 degrees" />
 
-*The cloud drifts, the rain falls, and the temperature card flips.*
-
-
+*The cloud drifts, the rain falls, the sun dims, and she opens her umbrella.*
 
 <h1 align="center">Weather App</h1>
 
