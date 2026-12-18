@@ -1,6 +1,7 @@
-<img src="docs/banner.svg" width="100%" alt="A small pink pixel character stands under a drifting cloud, opens an umbrella as the rain starts, and the temperature readout flips from 21 to 18 degrees" />
+<img src="docs/preview.gif" width="100%" alt="Real screens from the app: Alexandria's current conditions and forecast, the city picker with two Cairos, and the message shown when the connection drops" />
 
-*A pink pixel weather scene: the cloud drifts in, rain starts, the umbrella goes up, and the temperature drops from 21 to 18 degrees.*
+*Real screens from the app: Alexandria's current conditions and forecast, the city picker when a name matches two places, and the message shown when the connection drops.*
+
 
 <h1 align="center">Weather App</h1>
 
